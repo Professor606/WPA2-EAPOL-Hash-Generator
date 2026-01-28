@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated files
+wifi.hc22000
+pass.txt
